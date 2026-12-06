@@ -154,4 +154,7 @@ Sinh viên Kỹ thuật Phần mềm với định hướng **backend engineerin
 * Làm rõ kiến trúc Backend: Layered, Clean Architecture
 * Hoàn thiện pipeline build – test – deploy
 
+  
+[![GitHub stats](https://gitshine.com)](https://gitshine.com)
+
 ---
